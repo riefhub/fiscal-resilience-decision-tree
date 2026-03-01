@@ -1,0 +1,171 @@
+ID,Provinsi,Longitude,Latitude,Region
+1,Aceh,96.7494,4.6951,Sumatera
+2,Aceh,96.7494,4.6951,Sumatera
+3,Aceh,96.7494,4.6951,Sumatera
+4,Aceh,96.7494,4.6951,Sumatera
+5,Aceh,96.7494,4.6951,Sumatera
+6,Sumatera Utara,99.5451,2.1154,Sumatera
+7,Sumatera Utara,99.5451,2.1154,Sumatera
+8,Sumatera Utara,99.5451,2.1154,Sumatera
+9,Sumatera Utara,99.5451,2.1154,Sumatera
+10,Sumatera Utara,99.5451,2.1154,Sumatera
+11,Sumatera Barat,100.8,-0.7399,Sumatera
+12,Sumatera Barat,100.8,-0.7399,Sumatera
+13,Sumatera Barat,100.8,-0.7399,Sumatera
+14,Sumatera Barat,100.8,-0.7399,Sumatera
+15,Sumatera Barat,100.8,-0.7399,Sumatera
+16,Riau,101.7068,0.2933,Sumatera
+17,Riau,101.7068,0.2933,Sumatera
+18,Riau,101.7068,0.2933,Sumatera
+19,Riau,101.7068,0.2933,Sumatera
+20,Riau,101.7068,0.2933,Sumatera
+21,Kepulauan Riau,108.1429,3.9457,Sumatera
+22,Kepulauan Riau,108.1429,3.9457,Sumatera
+23,Kepulauan Riau,108.1429,3.9457,Sumatera
+24,Kepulauan Riau,108.1429,3.9457,Sumatera
+25,Kepulauan Riau,108.1429,3.9457,Sumatera
+26,Jambi,103.6131,-1.6101,Sumatera
+27,Jambi,103.6131,-1.6101,Sumatera
+28,Jambi,103.6131,-1.6101,Sumatera
+29,Jambi,103.6131,-1.6101,Sumatera
+30,Jambi,103.6131,-1.6101,Sumatera
+31,Sumatera Selatan,103.9144,-3.3194,Sumatera
+32,Sumatera Selatan,103.9144,-3.3194,Sumatera
+33,Sumatera Selatan,103.9144,-3.3194,Sumatera
+34,Sumatera Selatan,103.9144,-3.3194,Sumatera
+35,Sumatera Selatan,103.9144,-3.3194,Sumatera
+36,Bangka Belitung,106.4406,-2.7411,Sumatera
+37,Bangka Belitung,106.4406,-2.7411,Sumatera
+38,Bangka Belitung,106.4406,-2.7411,Sumatera
+39,Bangka Belitung,106.4406,-2.7411,Sumatera
+40,Bangka Belitung,106.4406,-2.7411,Sumatera
+41,Bengkulu,102.26,-3.7928,Sumatera
+42,Bengkulu,102.26,-3.7928,Sumatera
+43,Bengkulu,102.26,-3.7928,Sumatera
+44,Bengkulu,102.26,-3.7928,Sumatera
+45,Bengkulu,102.26,-3.7928,Sumatera
+46,Lampung,105.4068,-4.5586,Sumatera
+47,Lampung,105.4068,-4.5586,Sumatera
+48,Lampung,105.4068,-4.5586,Sumatera
+49,Lampung,105.4068,-4.5586,Sumatera
+50,Lampung,105.4068,-4.5586,Sumatera
+51,Banten,106.064,-6.4058,Jawa
+52,Banten,106.064,-6.4058,Jawa
+53,Banten,106.064,-6.4058,Jawa
+54,Banten,106.064,-6.4058,Jawa
+55,Banten,106.064,-6.4058,Jawa
+56,DKI Jakarta,106.8456,-6.2088,Jawa
+57,DKI Jakarta,106.8456,-6.2088,Jawa
+58,DKI Jakarta,106.8456,-6.2088,Jawa
+59,DKI Jakarta,106.8456,-6.2088,Jawa
+60,DKI Jakarta,106.8456,-6.2088,Jawa
+61,Jawa Barat,107.6186,-6.9039,Jawa
+62,Jawa Barat,107.6186,-6.9039,Jawa
+63,Jawa Barat,107.6186,-6.9039,Jawa
+64,Jawa Barat,107.6186,-6.9039,Jawa
+65,Jawa Barat,107.6186,-6.9039,Jawa
+66,Jawa Tengah,110.1403,-7.15,Jawa
+67,Jawa Tengah,110.1403,-7.15,Jawa
+68,Jawa Tengah,110.1403,-7.15,Jawa
+69,Jawa Tengah,110.1403,-7.15,Jawa
+70,Jawa Tengah,110.1403,-7.15,Jawa
+71,DI Yogyakarta,110.3695,-7.7956,Jawa
+72,DI Yogyakarta,110.3695,-7.7956,Jawa
+73,DI Yogyakarta,110.3695,-7.7956,Jawa
+74,DI Yogyakarta,110.3695,-7.7956,Jawa
+75,DI Yogyakarta,110.3695,-7.7956,Jawa
+76,Jawa Timur,112.2384,-7.5361,Jawa
+77,Jawa Timur,112.2384,-7.5361,Jawa
+78,Jawa Timur,112.2384,-7.5361,Jawa
+79,Jawa Timur,112.2384,-7.5361,Jawa
+80,Jawa Timur,112.2384,-7.5361,Jawa
+81,Bali,115.1889,-8.4095,Bali & Nusa Tenggara
+82,Bali,115.1889,-8.4095,Bali & Nusa Tenggara
+83,Bali,115.1889,-8.4095,Bali & Nusa Tenggara
+84,Bali,115.1889,-8.4095,Bali & Nusa Tenggara
+85,Bali,115.1889,-8.4095,Bali & Nusa Tenggara
+86,Nusa Tenggara Barat,117.3616,-8.6529,Bali & Nusa Tenggara
+87,Nusa Tenggara Barat,117.3616,-8.6529,Bali & Nusa Tenggara
+88,Nusa Tenggara Barat,117.3616,-8.6529,Bali & Nusa Tenggara
+89,Nusa Tenggara Barat,117.3616,-8.6529,Bali & Nusa Tenggara
+90,Nusa Tenggara Barat,117.3616,-8.6529,Bali & Nusa Tenggara
+91,Nusa Tenggara Timur,121.0794,-8.6574,Bali & Nusa Tenggara
+92,Nusa Tenggara Timur,121.0794,-8.6574,Bali & Nusa Tenggara
+93,Nusa Tenggara Timur,121.0794,-8.6574,Bali & Nusa Tenggara
+94,Nusa Tenggara Timur,121.0794,-8.6574,Bali & Nusa Tenggara
+95,Nusa Tenggara Timur,121.0794,-8.6574,Bali & Nusa Tenggara
+96,Kalimantan Barat,111.096,0.1323,Kalimantan
+97,Kalimantan Barat,111.096,0.1323,Kalimantan
+98,Kalimantan Barat,111.096,0.1323,Kalimantan
+99,Kalimantan Barat,111.096,0.1323,Kalimantan
+100,Kalimantan Barat,111.096,0.1323,Kalimantan
+101,Kalimantan Tengah,113.3824,-1.6815,Kalimantan
+102,Kalimantan Tengah,113.3824,-1.6815,Kalimantan
+103,Kalimantan Tengah,113.3824,-1.6815,Kalimantan
+104,Kalimantan Tengah,113.3824,-1.6815,Kalimantan
+105,Kalimantan Tengah,113.3824,-1.6815,Kalimantan
+106,Kalimantan Selatan,115.2838,-3.0926,Kalimantan
+107,Kalimantan Selatan,115.2838,-3.0926,Kalimantan
+108,Kalimantan Selatan,115.2838,-3.0926,Kalimantan
+109,Kalimantan Selatan,115.2838,-3.0926,Kalimantan
+110,Kalimantan Selatan,115.2838,-3.0926,Kalimantan
+111,Kalimantan Timur,116.4194,1.6407,Kalimantan
+112,Kalimantan Timur,116.4194,1.6407,Kalimantan
+113,Kalimantan Timur,116.4194,1.6407,Kalimantan
+114,Kalimantan Timur,116.4194,1.6407,Kalimantan
+115,Kalimantan Timur,116.4194,1.6407,Kalimantan
+116,Kalimantan Utara,116.0414,3.0731,Kalimantan
+117,Kalimantan Utara,116.0414,3.0731,Kalimantan
+118,Kalimantan Utara,116.0414,3.0731,Kalimantan
+119,Kalimantan Utara,116.0414,3.0731,Kalimantan
+120,Kalimantan Utara,116.0414,3.0731,Kalimantan
+121,Sulawesi Utara,124.8413,1.4931,Sulawesi
+122,Sulawesi Utara,124.8413,1.4931,Sulawesi
+123,Sulawesi Utara,124.8413,1.4931,Sulawesi
+124,Sulawesi Utara,124.8413,1.4931,Sulawesi
+125,Sulawesi Utara,124.8413,1.4931,Sulawesi
+126,Gorontalo,122.4467,0.6999,Sulawesi
+127,Gorontalo,122.4467,0.6999,Sulawesi
+128,Gorontalo,122.4467,0.6999,Sulawesi
+129,Gorontalo,122.4467,0.6999,Sulawesi
+130,Gorontalo,122.4467,0.6999,Sulawesi
+131,Sulawesi Tengah,121.4456,-1.43,Sulawesi
+132,Sulawesi Tengah,121.4456,-1.43,Sulawesi
+133,Sulawesi Tengah,121.4456,-1.43,Sulawesi
+134,Sulawesi Tengah,121.4456,-1.43,Sulawesi
+135,Sulawesi Tengah,121.4456,-1.43,Sulawesi
+136,Sulawesi Barat,119.2321,-2.8442,Sulawesi
+137,Sulawesi Barat,119.2321,-2.8442,Sulawesi
+138,Sulawesi Barat,119.2321,-2.8442,Sulawesi
+139,Sulawesi Barat,119.2321,-2.8442,Sulawesi
+140,Sulawesi Barat,119.2321,-2.8442,Sulawesi
+141,Sulawesi Selatan,119.9741,-3.6688,Sulawesi
+142,Sulawesi Selatan,119.9741,-3.6688,Sulawesi
+143,Sulawesi Selatan,119.9741,-3.6688,Sulawesi
+144,Sulawesi Selatan,119.9741,-3.6688,Sulawesi
+145,Sulawesi Selatan,119.9741,-3.6688,Sulawesi
+146,Sulawesi Tenggara,122.1746,-4.1449,Sulawesi
+147,Sulawesi Tenggara,122.1746,-4.1449,Sulawesi
+148,Sulawesi Tenggara,122.1746,-4.1449,Sulawesi
+149,Sulawesi Tenggara,122.1746,-4.1449,Sulawesi
+150,Sulawesi Tenggara,122.1746,-4.1449,Sulawesi
+151,Maluku,130.1453,-3.2385,Maluku & Papua
+152,Maluku,130.1453,-3.2385,Maluku & Papua
+153,Maluku,130.1453,-3.2385,Maluku & Papua
+154,Maluku,130.1453,-3.2385,Maluku & Papua
+155,Maluku,130.1453,-3.2385,Maluku & Papua
+156,Maluku Utara,127.8082,1.57,Maluku & Papua
+157,Maluku Utara,127.8082,1.57,Maluku & Papua
+158,Maluku Utara,127.8082,1.57,Maluku & Papua
+159,Maluku Utara,127.8082,1.57,Maluku & Papua
+160,Maluku Utara,127.8082,1.57,Maluku & Papua
+161,Papua,138.0804,-4.2699,Maluku & Papua
+162,Papua,138.0804,-4.2699,Maluku & Papua
+163,Papua,138.0804,-4.2699,Maluku & Papua
+164,Papua,138.0804,-4.2699,Maluku & Papua
+165,Papua,138.0804,-4.2699,Maluku & Papua
+166,Papua Barat,133.1747,-1.3361,Maluku & Papua
+167,Papua Barat,133.1747,-1.3361,Maluku & Papua
+168,Papua Barat,133.1747,-1.3361,Maluku & Papua
+169,Papua Barat,133.1747,-1.3361,Maluku & Papua
+170,Papua Barat,133.1747,-1.3361,Maluku & Papua
